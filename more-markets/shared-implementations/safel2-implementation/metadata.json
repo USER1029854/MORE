@@ -1,0 +1,40 @@
+{
+  "address": "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762",
+  "name": "SafeL2",
+  "is_verified": true,
+  "compiler_version": "v0.7.6+commit.7338295f",
+  "evm_version": "default",
+  "optimization_enabled": false,
+  "optimization_runs": null,
+  "license_type": "none",
+  "language": "solidity",
+  "proxy_type": null,
+  "implementations": [],
+  "external_libraries": [],
+  "constructor_args_raw": null,
+  "decoded_constructor_args": null,
+  "compiler_settings": {
+    "libraries": {},
+    "metadata": {
+      "useLiteralContent": true
+    },
+    "optimizer": {
+      "enabled": false,
+      "runs": 200
+    },
+    "outputSelection": {
+      "*": {
+        "": [
+          "*"
+        ],
+        "*": [
+          "*"
+        ]
+      }
+    }
+  },
+  "verified_at": "2026-04-21T07:31:22.373285Z",
+  "is_fully_verified": true,
+  "is_verified_via_sourcify": false,
+  "is_blueprint": false
+}

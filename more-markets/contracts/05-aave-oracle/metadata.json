@@ -1,0 +1,100 @@
+{
+  "address": "0x7287f12c268D7Dff22aAA5c2AA242D7640041cB1",
+  "name": "AaveOracle",
+  "is_verified": true,
+  "compiler_version": "v0.8.10+commit.fc410830",
+  "evm_version": "berlin",
+  "optimization_enabled": true,
+  "optimization_runs": 100000,
+  "license_type": "none",
+  "language": "solidity",
+  "proxy_type": null,
+  "implementations": [],
+  "external_libraries": [],
+  "constructor_args_raw": "0000000000000000000000001830a96466d1d108935865c75b0a9548681cfd9a00000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000160000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005f5e1000000000000000000000000000000000000000000000000000000000000000004000000000000000000000000d3bf53dac106a0290b0483ecbc89d40fcc961f3e0000000000000000000000001b97100ea1d7126c4d60027e231ea4cb25314bdb0000000000000000000000007f27352d5f83db87a5a3e00f4b07cc2138d8ee52000000000000000000000000a0197b2044d28b08be34d98b23c9312158ea9a180000000000000000000000000000000000000000000000000000000000000004000000000000000000000000a0f0d87c10a5dedbd79c2ee116bea1339bf5525d000000000000000000000000b9c94fc69bf20fab29c146b1efa1b2671328d5dc000000000000000000000000a03738db9b78ee011a1607b4726c11862eab1f40000000000000000000000000792be9af3e07e9c27b7575af31c678fe4bf2a0ab",
+  "decoded_constructor_args": [
+    [
+      "0x1830a96466d1d108935865c75B0a9548681Cfd9A",
+      {
+        "internalType": "contract IPoolAddressesProvider",
+        "name": "provider",
+        "type": "address"
+      }
+    ],
+    [
+      [
+        "0xd3bF53DAC106A0290B0483EcBC89d40FcC961f3e",
+        "0x1b97100eA1D7126C4d60027e231EA4CB25314bdb",
+        "0x7f27352D5F83Db87a5A3E00f4B07Cc2138D8ee52",
+        "0xA0197b2044D28b08Be34d98b23c9312158Ea9A18"
+      ],
+      {
+        "internalType": "address[]",
+        "name": "assets",
+        "type": "address[]"
+      }
+    ],
+    [
+      [
+        "0xA0f0D87c10A5DedBD79c2EE116bea1339bF5525D",
+        "0xb9C94fC69Bf20fab29C146b1Efa1B2671328D5Dc",
+        "0xA03738Db9b78Ee011a1607B4726C11862EaB1f40",
+        "0x792be9af3e07e9C27B7575Af31C678Fe4BF2a0Ab"
+      ],
+      {
+        "internalType": "address[]",
+        "name": "sources",
+        "type": "address[]"
+      }
+    ],
+    [
+      "0x0000000000000000000000000000000000000000",
+      {
+        "internalType": "address",
+        "name": "fallbackOracle",
+        "type": "address"
+      }
+    ],
+    [
+      "0x0000000000000000000000000000000000000000",
+      {
+        "internalType": "address",
+        "name": "baseCurrency",
+        "type": "address"
+      }
+    ],
+    [
+      "100000000",
+      {
+        "internalType": "uint256",
+        "name": "baseCurrencyUnit",
+        "type": "uint256"
+      }
+    ]
+  ],
+  "compiler_settings": {
+    "evmVersion": "berlin",
+    "libraries": {},
+    "metadata": {
+      "useLiteralContent": true
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 100000
+    },
+    "outputSelection": {
+      "*": {
+        "": [
+          "*"
+        ],
+        "*": [
+          "*"
+        ]
+      }
+    }
+  },
+  "verified_at": "2026-04-21T07:26:46.274887Z",
+  "is_fully_verified": true,
+  "is_verified_via_sourcify": false,
+  "is_blueprint": false
+}

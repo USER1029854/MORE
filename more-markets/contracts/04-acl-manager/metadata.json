@@ -1,0 +1,50 @@
+{
+  "address": "0x5729bD11B09FA80487221c32F47D22Fc255B1a5D",
+  "name": "ACLManager",
+  "is_verified": true,
+  "compiler_version": "v0.8.10+commit.fc410830",
+  "evm_version": "berlin",
+  "optimization_enabled": true,
+  "optimization_runs": 100000,
+  "license_type": "none",
+  "language": "solidity",
+  "proxy_type": null,
+  "implementations": [],
+  "external_libraries": [],
+  "constructor_args_raw": "0000000000000000000000001830a96466d1d108935865c75b0a9548681cfd9a",
+  "decoded_constructor_args": [
+    [
+      "0x1830a96466d1d108935865c75B0a9548681Cfd9A",
+      {
+        "internalType": "contract IPoolAddressesProvider",
+        "name": "provider",
+        "type": "address"
+      }
+    ]
+  ],
+  "compiler_settings": {
+    "evmVersion": "berlin",
+    "libraries": {},
+    "metadata": {
+      "useLiteralContent": true
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 100000
+    },
+    "outputSelection": {
+      "*": {
+        "": [
+          "*"
+        ],
+        "*": [
+          "*"
+        ]
+      }
+    }
+  },
+  "verified_at": "2026-04-21T07:26:54.584557Z",
+  "is_fully_verified": true,
+  "is_verified_via_sourcify": false,
+  "is_blueprint": false
+}

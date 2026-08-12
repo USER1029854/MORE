@@ -1,0 +1,110 @@
+{
+  "address": "0x91eB147463a84112a57DAd27a180cDfDd628806B",
+  "name": "Pool",
+  "is_verified": true,
+  "compiler_version": "v0.8.10+commit.fc410830",
+  "evm_version": "berlin",
+  "optimization_enabled": true,
+  "optimization_runs": 100000,
+  "license_type": "none",
+  "language": "solidity",
+  "proxy_type": null,
+  "implementations": [],
+  "external_libraries": [
+    {
+      "name": "BorrowLogic",
+      "address_hash": "0xB8e587F477655Fd29D6C14548ce29fD8E8851Caf"
+    },
+    {
+      "name": "BridgeLogic",
+      "address_hash": "0x76Af77a51244BfBB17e5f78318709dD9619409e3"
+    },
+    {
+      "name": "EModeLogic",
+      "address_hash": "0xb08A68238EdF1251f82FA2C82494Faaac58A4DEC"
+    },
+    {
+      "name": "FlashLoanLogic",
+      "address_hash": "0xbeA39a60a6265D3Fd2E0C0C222f6cc27909Cd17b"
+    },
+    {
+      "name": "LiquidationLogic",
+      "address_hash": "0x8240493C804A96E992d28bBEA96C3A1a4AD034cd"
+    },
+    {
+      "name": "PoolLogic",
+      "address_hash": "0x29166f43aA95911CbffBB394f0C05B5c48836796"
+    },
+    {
+      "name": "SupplyLogic",
+      "address_hash": "0x7f2b61478aAB35b2412A98481b74f87F329f3Ca3"
+    }
+  ],
+  "constructor_args_raw": "0x0000000000000000000000001830a96466d1d108935865c75b0a9548681cfd9a",
+  "decoded_constructor_args": [
+    [
+      "0x1830a96466d1d108935865c75B0a9548681Cfd9A",
+      {
+        "internalType": "contract IPoolAddressesProvider",
+        "name": "provider",
+        "type": "address"
+      }
+    ]
+  ],
+  "compiler_settings": {
+    "evmVersion": "berlin",
+    "libraries": {
+      "contracts/protocol/libraries/logic/BorrowLogic.sol": {
+        "BorrowLogic": "0xB8e587F477655Fd29D6C14548ce29fD8E8851Caf"
+      },
+      "contracts/protocol/libraries/logic/BridgeLogic.sol": {
+        "BridgeLogic": "0x76Af77a51244BfBB17e5f78318709dD9619409e3"
+      },
+      "contracts/protocol/libraries/logic/EModeLogic.sol": {
+        "EModeLogic": "0xb08A68238EdF1251f82FA2C82494Faaac58A4DEC"
+      },
+      "contracts/protocol/libraries/logic/FlashLoanLogic.sol": {
+        "FlashLoanLogic": "0xbeA39a60a6265D3Fd2E0C0C222f6cc27909Cd17b"
+      },
+      "contracts/protocol/libraries/logic/LiquidationLogic.sol": {
+        "LiquidationLogic": "0x8240493C804A96E992d28bBEA96C3A1a4AD034cd"
+      },
+      "contracts/protocol/libraries/logic/PoolLogic.sol": {
+        "PoolLogic": "0x29166f43aA95911CbffBB394f0C05B5c48836796"
+      },
+      "contracts/protocol/libraries/logic/SupplyLogic.sol": {
+        "SupplyLogic": "0x7f2b61478aAB35b2412A98481b74f87F329f3Ca3"
+      }
+    },
+    "metadata": {
+      "bytecodeHash": "ipfs",
+      "useLiteralContent": false
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 100000
+    },
+    "outputSelection": {
+      "*": {
+        "": [
+          "*"
+        ],
+        "*": [
+          "*"
+        ]
+      }
+    },
+    "remappings": [
+      "@aave/=node_modules/@aave/",
+      "eth-gas-reporter/=node_modules/eth-gas-reporter/",
+      "hardhat-deploy/=node_modules/hardhat-deploy/",
+      "hardhat/=node_modules/hardhat/",
+      "forge-std/=lib/forge-std/src/"
+    ],
+    "viaIR": false
+  },
+  "verified_at": "2026-04-21T07:25:30.054634Z",
+  "is_fully_verified": false,
+  "is_verified_via_sourcify": false,
+  "is_blueprint": false
+}

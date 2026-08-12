@@ -1,0 +1,55 @@
+{
+  "address": "0xBc92aac2DBBF42215248B5688eb3D3D2b32f2c8d",
+  "name": "InitializableImmutableAdminUpgradeabilityProxy",
+  "is_verified": true,
+  "compiler_version": "v0.8.10+commit.fc410830",
+  "evm_version": "berlin",
+  "optimization_enabled": true,
+  "optimization_runs": 100000,
+  "license_type": "none",
+  "language": "solidity",
+  "proxy_type": "eip1967",
+  "implementations": [
+    {
+      "address_hash": "0x91eB147463a84112a57DAd27a180cDfDd628806B",
+      "name": "Pool"
+    }
+  ],
+  "external_libraries": [],
+  "constructor_args_raw": "0000000000000000000000001830a96466d1d108935865c75b0a9548681cfd9a",
+  "decoded_constructor_args": [
+    [
+      "0x1830a96466d1d108935865c75B0a9548681Cfd9A",
+      {
+        "internalType": "address",
+        "name": "admin",
+        "type": "address"
+      }
+    ]
+  ],
+  "compiler_settings": {
+    "evmVersion": "berlin",
+    "libraries": {},
+    "metadata": {
+      "useLiteralContent": true
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 100000
+    },
+    "outputSelection": {
+      "*": {
+        "": [
+          "*"
+        ],
+        "*": [
+          "*"
+        ]
+      }
+    }
+  },
+  "verified_at": "2026-04-21T07:25:57.780047Z",
+  "is_fully_verified": true,
+  "is_verified_via_sourcify": false,
+  "is_blueprint": false
+}
